@@ -1,0 +1,7 @@
+dataset_name,crop,source_platform,doi_or_url,license,role_in_cropguard,verified_date,status
+RiceLeafDisease-BD5,Rice,Mendeley Data,https://doi.org/10.17632/sjkptpgv79.2,CC BY 4.0,Main rice training data,2026-12-06,Pending
+RiceLeafDiseaseBD,Rice,Mendeley Data,https://doi.org/10.17632/86s4jzj2m4.2,CC BY 4.0,Training lesion and severity work,2026-12-06,Pending
+RiceLeafBD,Rice,Mendeley Data,https://doi.org/10.17632/kx9rx8p2mz.1,CC BY 4.0,Extra training and cross-dataset testing,2026-12-06,Pending
+RiceyLeafDisease,Rice,Mendeley Data,https://doi.org/10.17632/t46kkgh2yw.1,CC BY 4.0,Additional classes and regional variety,2026-12-06,Pending
+BanglaRiceLeaf,Rice,Harvard Dataverse,https://doi.org/10.7910/DVN/XAOBYW,CC BY-NC 4.0 / Academic (verify Dataverse terms),Cross-dataset test set,2026-12-06,Pending
+Dhan-Shomadhan,Rice,Mendeley Data,https://doi.org/10.17632/znsxdctwtt.1,CC BY 4.0,Background-bias test,2026-12-06,Pending
