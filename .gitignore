@@ -1,0 +1,41 @@
+# Environment & Secrets
+.env
+*.local
+
+# Datasets & Heavy ML Artifacts (keep locally / in Google Drive)
+datasets/
+raw_data/
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.faiss
+rag/index/*
+!rag/index/.gitkeep
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# PHP / Uploads
+services/php_api/vendor/
+services/php_api/uploads/*
+!services/php_api/uploads/.gitkeep
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
